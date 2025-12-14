@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 Cudów</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo-box">
+                <h1 class="main-title">7 <span>Cudów</span></h1>
+                <p class="sub-header">Współczesne dzieła ludzkości</p>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="#gallery"><i class="fas fa-images"></i> Galeria</a>
+                <a href="#list"><i class="fas fa-list-ol"></i> Lista</a>
+                <a href="#facts"><i class="fas fa-info-circle"></i> Informacje</a>
+                <a href="#maps"><i class="fas fa-map-marked-alt"></i> Mapy</a>
+                <a href="#survey"><i class="fas fa-poll"></i> Ankieta</a>
+            </nav>
+            
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            
+            <nav class="mobile-nav">
+                <a href="#gallery"><i class="fas fa-images"></i> Galeria</a>
+                <a href="#list"><i class="fas fa-list-ol"></i> Lista</a>
+                <a href="#facts"><i class="fas fa-info-circle"></i> Informacje</a>
+                <a href="#maps"><i class="fas fa-map-marked-alt"></i> Mapy</a>
+                <a href="#survey"><i class="fas fa-poll"></i> Ankieta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro-section">
+            <div class="intro-content">
+                <h2 class="section-title">7 Cudów</h2>
+                <p class="intro-text">
+                    W 2007 roku ogłoszono wyniki globalnego głosowania, w którym wybrano 7 Nowych Cudów Świata.
+                    Te niezwykłe miejsca reprezentują największe osiągnięcia ludzkości w dziedzinie architektury,
+                    inżynierii i sztuki na przestrzeni ostatnich dwóch tysięcy lat.
+                </p>
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <div class="stat-value">7</div>
+                        <div class="stat-label">Cudów</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">100M+</div>
+                        <div class="stat-label">Głosów</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">7</div>
+                        <div class="stat-label">Kontynentów</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <h2 class="section-title"><i class="fas fa-camera"></i> Galeria</h2>
+            <div class="gallery-wrapper">
+                <div class="slider-container">
+                    <div class="slider-track">
+                        <div class="slide active">
+                            <img src="media/chichen.jpg" alt="Chichén Itzá">
+                            <div class="slide-info">
+                                <h3>Chichén Itzá, Meksyk</h3>
+                                <p>Starożytne miasto Majów założone w V wieku n.e. Słynna piramida El Castillo była świątynią poświęconą bogu Kukulkanowi. Budowla ma 365 stopni, co odpowiada dniom w roku.</p>
+                                <div class="slide-details">
+                                    <span><i class="fas fa-ruler-vertical"></i> 30 m wysokości</span>
+                                    <span><i class="fas fa-calendar"></i> V-XV w. n.e.</span>
+                                </div>
+                                <a href="#maps" class="map-btn"><i class="fas fa-map-marker-alt"></i> Jukatan, Meksyk</a>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="media/machu.jpg" alt="Machu Picchu">
+                            <div class="slide-info">
+                                <h3>Machu Picchu, Peru</h3>
+                                <p>XV-wieczne miasto Inków położone 2400 m n.p.m. w Andach. Zbudowane bez użycia zaprawy murarskiej, uznawane za najważniejsze odkrycie archeologiczne XX wieku.</p>
+                                <div class="slide-details">
+                                    <span><i class="fas fa-mountain"></i> 2400 m n.p.m.</span>
+                                    <span><i class="fas fa-history"></i> XV w. n.e.</span>
+                                </div>
+                                <a href="#maps" class="map-btn"><i class="fas fa-map-marker-alt"></i> Andy, Peru</a>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="media/koloseum.jpg" alt="Koloseum">
+                            <div class="slide-info">
+                                <h3>Koloseum, Włochy</h3>
+                                <p>Rzymski amfiteatr z I wieku n.e., mogący pomieścić 50-80 tysięcy widzów. Miejsce walk gladiatorów i innych widowisk. Symbol potęgi Imperium Rzymskiego.</p>
+                                <div class="slide-details">
+                                    <span><i class="fas fa-users"></i> 80 tys. osób</span>
+                                    <span><i class="fas fa-landmark"></i> 80 n.e.</span>
+                                </div>
+                                <a href="#maps" class="map-btn"><i class="fas fa-map-marker-alt"></i> Rzym, Włochy</a>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="media/tadz.jpg" alt="Tadż Mahal">
+                            <div class="slide-info">
+                                <h3>Tadż Mahal, Indie</h3>
+                                <p>Mauzoleum z białego marmuru zbudowane w XVII wieku przez władcę Shah Jahana dla upamiętnienia żony. Uznawane za szczytowe osiągnięcie architektury mogolskiej.</p>
+                                <div class="slide-details">
+                                    <span><i class="fas fa-gem"></i> Marmur biały</span>
+                                    <span><i class="fas fa-heart"></i> 1632-1653</span>
+                                </div>
+                                <a href="#maps" class="map-btn"><i class="fas fa-map-marker-alt"></i> Agra, Indie</a>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="media/petra.jpg" alt="Petra">
+                            <div class="slide-info">
+                                <h3>Petra, Jordania</h3>
+                                <p>Starożytne miasto wykute w różowych skałach przez Nabatejczyków. Skarbiec Al-Khazneh to najbardziej rozpoznawalna budowla, widoczna w filmie "Indiana Jones".</p>
+                                <div class="slide-details">
+                                    <span><i class="fas fa-mountain"></i> Wykute w skale</span>
+                                    <span><i class="fas fa-history"></i> IV w. p.n.e.</span>
+                                </div>
+                                <a href="#maps" class="map-btn"><i class="fas fa-map-marker-alt"></i> Ma'an, Jordania</a>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="media/mur.jpg" alt="Wielki Mur Chiński">
+                            <div class="slide-info">
+                                <h3>Wielki Mur Chiński</h3>
+                                <p>System fortyfikacji o długości ponad 21 000 km, budowany od VII wieku p.n.e. do XVII wieku n.e. Jedyna budowla widoczna z kosmosu (nieprawda, ale popularny mit).</p>
+                                <div class="slide-details">
+                                    <span><i class="fas fa-ruler-horizontal"></i> 21 196 km</span>
+                                    <span><i class="fas fa-shield-alt"></i> VII w. p.n.e.</span>
+                                </div>
+                                <a href="#maps" class="map-btn"><i class="fas fa-map-marker-alt"></i> Chiny</a>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img src="media/chrystus.jpg" alt="Chrystus Odkupiciel">
+                            <div class="slide-info">
+                                <h3>Chrystus Odkupiciel, Brazylia</h3>
+                                <p>38-metrowy posąg Jezusa Chrystusa na szczycie góry Corcovado w Rio de Janeiro. Symbol chrześcijaństwa i brazylijskiej gościnności. Zbudowany w latach 1922-1931.</p>
+                                <div class="slide-details">
+                                    <span><i class="fas fa-ruler-vertical"></i> 38 m wysokości</span>
+                                    <span><i class="fas fa-church"></i> 1931 rok</span>
+                                </div>
+                                <a href="#maps" class="map-btn"><i class="fas fa-map-marker-alt"></i> Rio de Janeiro, Brazylia</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="nav-btn prev-btn" onclick="changeSlide(-1)">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="nav-btn next-btn" onclick="changeSlide(1)">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    
+                    <div class="dots-container">
+                        <span class="dot active" onclick="goToSlide(0)"></span>
+                        <span class="dot" onclick="goToSlide(1)"></span>
+                        <span class="dot" onclick="goToSlide(2)"></span>
+                        <span class="dot" onclick="goToSlide(3)"></span>
+                        <span class="dot" onclick="goToSlide(4)"></span>
+                        <span class="dot" onclick="goToSlide(5)"></span>
+                        <span class="dot" onclick="goToSlide(6)"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="list" class="list-section">
+            <h2 class="section-title"><i class="fas fa-list-ol"></i> Lista 7 Cudów</h2>
+            <div class="wonders-list">
+                <div class="list-item">
+                    <div class="item-number">1</div>
+                    <div class="item-content">
+                        <h3>Chichén Itzá</h3>
+                        <p class="item-location">Jukatan, Meksyk | V-XV w. n.e.</p>
+                        <p>Starożytne miasto Majów ze słynną piramidą El Castillo poświęconą bogu Kukulkanowi.</p>
+                    </div>
+                </div>
+                <div class="list-item">
+                    <div class="item-number">2</div>
+                    <div class="item-content">
+                        <h3>Machu Picchu</h3>
+                        <p class="item-location">Andy, Peru | XV w. n.e.</p>
+                        <p>Zaginione miasto Inków położone wysoko w Andach, odkryte w 1911 roku.</p>
+                    </div>
+                </div>
+                <div class="list-item">
+                    <div class="item-number">3</div>
+                    <div class="item-content">
+                        <h3>Koloseum</h3>
+                        <p class="item-location">Rzym, Włochy | 80 n.e.</p>
+                        <p>Największy amfiteatr w Rzymie, miejsce walk gladiatorów i widowisk.</p>
+                    </div>
+                </div>
+                <div class="list-item">
+                    <div class="item-number">4</div>
+                    <div class="item-content">
+                        <h3>Tadż Mahal</h3>
+                        <p class="item-location">Agra, Indie | 1632-1653</p>
+                        <p>Mauzoleum z białego marmuru, pomnik miłości władcy do żony.</p>
+                    </div>
+                </div>
+                <div class="list-item">
+                    <div class="item-number">5</div>
+                    <div class="item-content">
+                        <h3>Petra</h3>
+                        <p class="item-location">Jordania | IV w. p.n.e.</p>
+                        <p>Różowe miasto wykute w skale przez starożytnych Nabatejczyków.</p>
+                    </div>
+                </div>
+                <div class="list-item">
+                    <div class="item-number">6</div>
+                    <div class="item-content">
+                        <h3>Wielki Mur Chiński</h3>
+                        <p class="item-location">Chiny | VII w. p.n.e. - XVII w. n.e.</p>
+                        <p>Najdłuższa budowla obronna na świecie, chroniąca Chiny przed najazdami.</p>
+                    </div>
+                </div>
+                <div class="list-item">
+                    <div class="item-number">7</div>
+                    <div class="item-content">
+                        <h3>Chrystus Odkupiciel</h3>
+                        <p class="item-location">Rio de Janeiro, Brazylia | 1931</p>
+                        <p>38-metrowy posąg Jezusa Chrystusa, symbol Brazylii i chrześcijaństwa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="facts" class="facts-section">
+            <h2 class="section-title"><i class="fas fa-chart-bar"></i> Dane Techniczne</h2>
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Cud</th>
+                            <th>Wysokość/Długość</th>
+                            <th>Materiał</th>
+                            <th>Rok powstania</th>
+                            <th>Kontynent</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Chichén Itzá</td>
+                            <td>30 m</td>
+                            <td>Wapień</td>
+                            <td>V-XV w.</td>
+                            <td class="continent-na">Ameryka Płn.</td>
+                        </tr>
+                        <tr>
+                            <td>Machu Picchu</td>
+                            <td>2400 m n.p.m.</td>
+                            <td>Kamień</td>
+                            <td>XV w.</td>
+                            <td class="continent-sa">Ameryka Płd.</td>
+                        </tr>
+                        <tr>
+                            <td>Koloseum</td>
+                            <td>48 m</td>
+                            <td>Trawertyn</td>
+                            <td>80 n.e.</td>
+                            <td class="continent-eu">Europa</td>
+                        </tr>
+                        <tr>
+                            <td>Tadż Mahal</td>
+                            <td>73 m</td>
+                            <td>Marmur biały</td>
+                            <td>1653</td>
+                            <td class="continent-as">Azja</td>
+                        </tr>
+                        <tr>
+                            <td>Petra</td>
+                            <td>40 m</td>
+                            <td>Piaskowiec</td>
+                            <td>IV w. p.n.e.</td>
+                            <td class="continent-as">Azja</td>
+                        </tr>
+                        <tr>
+                            <td>Wielki Mur</td>
+                            <td>21 196 km</td>
+                            <td>Kamień, cegła</td>
+                            <td>VII w. p.n.e.</td>
+                            <td class="continent-as">Azja</td>
+                        </tr>
+                        <tr>
+                            <td>Chrystus Odkupiciel</td>
+                            <td>38 m</td>
+                            <td>Beton, steatyt</td>
+                            <td>1931</td>
+                            <td class="continent-sa">Ameryka Płd.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="maps" class="maps-section">
+            <h2 class="section-title"><i class="fas fa-map"></i> Lokalizacje</h2>
+            <div class="maps-container">
+                <div class="maps-slider">
+                    <div class="map-item active">
+                        <h3>Machu Picchu, Peru</h3>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62099.121038635416!2d-72.56326569999999!3d-13.1630682!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x916d9a5f89555555%3A0x3a10370ea4a01a27!2sMachu%20Picchu!5e0!3m2!1spl!2spl!4v1700000000000!5m2!1spl!2spl" allowfullscreen loading="lazy"></iframe>
+                        <p>Machu Picchu w peruwiańskich Andach - zaginione miasto Inków</p>
+                    </div>
+                    <div class="map-item">
+                        <h3>Tadż Mahal, Indie</h3>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3549.400553850174!2d78.0421532!3d27.1751448!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39747121d702ff6d%3A0xdd2ae4803f767dde!2sTaj%20Mahal!5e0!3m2!1spl!2spl!4v1700000000000!5m2!1spl!2spl" allowfullscreen loading="lazy"></iframe>
+                        <p>Tadż Mahal w Agrze - symbol miłości i architektury mogolskiej</p>
+                    </div>
+                    <div class="map-item">
+                        <h3>Koloseum, Włochy</h3>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.123073808986!2d12.4922309!3d41.8902102!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f61b6532013ad%3A0x28f1c82e908503c4!2sColosseum!5e0!3m2!1spl!2spl!4v1700000000000!5m2!1spl!2spl" allowfullscreen loading="lazy"></iframe>
+                        <p>Koloseum w Rzymie - ikona starożytnej architektury rzymskiej</p>
+                    </div>
+                </div>
+                
+                <button class="nav-btn prev-btn" onclick="changeMap(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="nav-btn next-btn" onclick="changeMap(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <section id="survey" class="survey-section">
+            <h2 class="section-title"><i class="fas fa-poll"></i> Ankieta</h2>
+            <form class="survey-form">
+                <div class="form-group">
+                    <label for="user-name">Imię</label>
+                    <input type="text" id="user-name" placeholder="Twoje imię">
+                </div>
+                
+                <div class="form-group">
+                    <p>Który cud jest najciekawszy?</p>
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="favorite" value="machu">
+                            Machu Picchu
+                        </label>
+                        <label>
+                            <input type="radio" name="favorite" value="tadz">
+                            Tadż Mahal
+                        </label>
+                        <label>
+                            <input type="radio" name="favorite" value="mur">
+                            Wielki Mur
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <p>Które kontynenty chcesz odwiedzić?</p>
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" name="continents[]" value="asia">
+                            Azja
+                        </label>
+                        <label>
+                            <input type="checkbox" name="continents[]" value="america">
+                            Ameryka
+                        </label>
+                        <label>
+                            <input type="checkbox" name="continents[]" value="europe">
+                            Europa
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="rating">Ocena strony (1-10)</label>
+                    <input type="number" id="rating" min="1" max="10" value="8">
+                </div>
+                
+                <div class="form-buttons">
+                    <button type="submit" class="btn submit-btn">Wyślij</button>
+                    <button type="reset" class="btn reset-btn">Wyczyść</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="video-section">
+            <h2 class="section-title"><i class="fas fa-film"></i> Film</h2>
+            <div class="video-container">
+                <div class="no-video-block">
+                    <div class="shrug-emoji">¯\_(ツ)_/¯</div>
+                    <h3>Nie udało mi się znaleźć/umieścić filmu</h3>
+                    <p>Przepraszam za niedogodność</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Oliwier Gawłowski | 2ta</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
